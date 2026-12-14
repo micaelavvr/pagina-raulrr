@@ -1,4 +1,41 @@
 {
   "schema_version": 1,
-  "channels": {}
+  "channels": {
+    "ewtn": {
+      "channel_id": "UCP-G5PtNEjL257XFBGqsy-w"
+    },
+    "pasolini": {
+      "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ"
+    },
+    "rosell": {
+      "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ"
+    },
+    "munilla": {
+      "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg"
+    },
+    "magnificat": {
+      "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw"
+    },
+    "vozcatolica": {
+      "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA"
+    },
+    "ariel": {
+      "channel_id": "UCLOVejlTsRiKNXUJEjP070Q"
+    },
+    "percy": {
+      "channel_id": "UCFncfuB-CNzDyipIuQtVh4w"
+    },
+    "fraynelson": {
+      "channel_id": "UC8BDeEogqEhK29bVPQeWzKA"
+    },
+    "hablarconjesus": {
+      "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg"
+    },
+    "barron": {
+      "channel_id": "UCvq4GADNz9sltdlA_dK3GBA"
+    },
+    "romanelli": {
+      "channel_id": "UC-ku7H0Lv98CqIutr7loEVw"
+    }
+  }
 }
