@@ -2,40 +2,100 @@
   "schema_version": 1,
   "channels": {
     "ewtn": {
-      "channel_id": "UCP-G5PtNEjL257XFBGqsy-w"
+      "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
+      "video_id": "in0_oIIsb28",
+      "title": "Las calles, los santuarios y los santos del Papa Francisco",
+      "url": "https://www.youtube.com/watch?v=in0_oIIsb28",
+      "published_at": "2026-12-14T11:33:10Z",
+      "duration_seconds": 1568
     },
     "pasolini": {
-      "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ"
+      "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
+      "video_id": "U1RXtYLm80k",
+      "title": "Laudes - Lunes III Semana de Adviento",
+      "url": "https://www.youtube.com/watch?v=U1RXtYLm80k",
+      "published_at": "2026-12-14T10:00:33Z",
+      "duration_seconds": 885
     },
     "rosell": {
-      "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ"
+      "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
+      "video_id": "gEhXKblzLdI",
+      "title": "Evangelio día Lunes 14/12/26 - Padre Carlos Rosell - Mateo 21, 23-27 - La autoridad de Jesús.",
+      "url": "https://www.youtube.com/watch?v=gEhXKblzLdI",
+      "published_at": "2026-12-14T14:02:39Z",
+      "duration_seconds": 930
     },
     "munilla": {
-      "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg"
+      "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
+      "video_id": "hk3Qvl3KOuc",
+      "title": "Pedir la bendición / Chantaje inmoral en Venezuela / Fallecimiento Wilson Tamayo (14-12-2026)",
+      "url": "https://www.youtube.com/watch?v=hk3Qvl3KOuc",
+      "published_at": "2026-12-14T09:14:33Z",
+      "duration_seconds": 3392
     },
     "magnificat": {
-      "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw"
+      "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
+      "video_id": "2RnP7HZmEyo",
+      "title": "La Santa Misa de Hoy | San Juan de la Cruz, presbítero  | 14-12-2026 | Pbro. Javier Martín, FM",
+      "url": "https://www.youtube.com/watch?v=2RnP7HZmEyo",
+      "published_at": "2026-12-14T10:01:40Z",
+      "duration_seconds": 1463
     },
     "vozcatolica": {
-      "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA"
+      "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
+      "video_id": "pMxhPt8pRXU",
+      "title": "«Buenos Días Dios» Jueves 19 Noviembre 33ª Sem TO Ap 5,1-10 / Sal 149,1-2.3-4.5-6a+9b /Lc 19,41-44.",
+      "url": "https://www.youtube.com/watch?v=pMxhPt8pRXU",
+      "published_at": "2026-11-19T04:39:45Z",
+      "duration_seconds": 623
     },
     "ariel": {
-      "channel_id": "UCLOVejlTsRiKNXUJEjP070Q"
+      "channel_id": "UCLOVejlTsRiKNXUJEjP070Q",
+      "video_id": "PIAEsO9educ",
+      "title": "14 de diciembre del 2026. Lunes de la tercera semana de Adviento.",
+      "url": "https://www.youtube.com/watch?v=PIAEsO9educ",
+      "published_at": "2026-12-14T03:45:51Z",
+      "duration_seconds": 483
     },
     "percy": {
-      "channel_id": "UCFncfuB-CNzDyipIuQtVh4w"
+      "channel_id": "UCFncfuB-CNzDyipIuQtVh4w",
+      "video_id": "F-hFIuvGYEw",
+      "title": "EVANGELIO DE SAN JUAN. Ponente Hno Guillermo Castillo OFM Cap",
+      "url": "https://www.youtube.com/watch?v=F-hFIuvGYEw",
+      "published_at": "2026-12-12T05:50:44Z",
+      "duration_seconds": 5282
     },
     "fraynelson": {
-      "channel_id": "UC8BDeEogqEhK29bVPQeWzKA"
+      "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
+      "video_id": "JYyK8kh0DwQ",
+      "title": "¡LA GRACIA! Lunes, 14 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=JYyK8kh0DwQ",
+      "published_at": "2026-12-14T10:30:07Z",
+      "duration_seconds": 542
     },
     "hablarconjesus": {
-      "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg"
+      "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
+      "video_id": "K2Irfn8TwEY",
+      "title": "El precio de la verdad  (14-12-26)",
+      "url": "https://www.youtube.com/watch?v=K2Irfn8TwEY",
+      "published_at": "2026-12-13T21:28:32Z",
+      "duration_seconds": 669
     },
     "barron": {
-      "channel_id": "UCvq4GADNz9sltdlA_dK3GBA"
+      "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
+      "video_id": "7keofo43fNw",
+      "title": "En Todas las Cosas, En Todo Momento — Sermón del Domingo del obispo Robert Barron",
+      "url": "https://www.youtube.com/watch?v=7keofo43fNw",
+      "published_at": "2026-12-12T16:00:09Z",
+      "duration_seconds": 844
     },
     "romanelli": {
-      "channel_id": "UC-ku7H0Lv98CqIutr7loEVw"
+      "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
+      "video_id": "cplro06siAI",
+      "title": "muertos... recemos por el fin de la guerra [13 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=cplro06siAI",
+      "published_at": "2026-12-13T18:07:06Z",
+      "duration_seconds": 514
     }
   }
 }
