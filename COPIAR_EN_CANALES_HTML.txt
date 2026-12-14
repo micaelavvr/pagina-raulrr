@@ -1,0 +1,14 @@
+EN EL ARCHIVO canales.html:
+
+Busca el cierre:
+</body>
+
+Inmediatamente ANTES, añade SOLO esta línea:
+
+<script src="/js/videos-auto.js" defer></script>
+
+No borres ningún <div class="channel-card">, <iframe>, <a class="channel-button">
+ni cambies tu CSS. Las tarjetas originales seguirán como respaldo.
+
+El <script> solo cambia el atributo src de los 12 iframes si GitHub
+ya generó un video válido en /data/videos.json.

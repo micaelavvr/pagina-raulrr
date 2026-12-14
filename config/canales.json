@@ -1,0 +1,78 @@
+{
+  "min_duration_seconds": 181,
+  "max_candidates_per_channel": 15,
+  "channels": [
+    {
+      "key": "ewtn",
+      "name": "EWTN España",
+      "channel_url": "https://www.youtube.com/@ewtnespana",
+      "match_labels": ["Canal EWTN"]
+    },
+    {
+      "key": "pasolini",
+      "name": "Padre Roberto Pasolini — PAXTV",
+      "channel_url": "https://www.youtube.com/@paxtvonline",
+      "match_labels": ["Canal Padre Roberto Pasolini"]
+    },
+    {
+      "key": "rosell",
+      "name": "Padre Carlos Rosell",
+      "channel_url": "https://www.youtube.com/@cooperatoresveritatis1383",
+      "match_labels": ["Canal Padre Carlos Rosell"]
+    },
+    {
+      "key": "munilla",
+      "name": "Obispo Munilla",
+      "channel_url": "https://www.youtube.com/@EnTiConfio_ObispoMunilla",
+      "match_labels": ["Canal Munilla"]
+    },
+    {
+      "key": "magnificat",
+      "name": "Padre Santiago Martín — Magnificat",
+      "channel_url": "https://www.youtube.com/@Magnificat.tv-FM",
+      "match_labels": ["Canal Magnificat"]
+    },
+    {
+      "key": "vozcatolica",
+      "name": "La Voz del Católico",
+      "channel_url": "https://www.youtube.com/@LaVozDelCatolico",
+      "match_labels": ["Canal Voz Católica"]
+    },
+    {
+      "key": "ariel",
+      "name": "Hno. Ariel Zuñiga",
+      "channel_url": "https://www.youtube.com/@05joariel",
+      "match_labels": ["Canal Hno. Ariel Zuñiga", "Canal Hno Ariel Zuniga"]
+    },
+    {
+      "key": "percy",
+      "name": "P. Percy Gutiérrez",
+      "channel_url": "https://www.youtube.com/@ParroquiaCristoSalvadorChama",
+      "match_labels": ["Canal P. Percy Gutiérrez", "Canal Percy Gutiérrez"]
+    },
+    {
+      "key": "fraynelson",
+      "name": "Fray Nelson Medina",
+      "channel_url": "https://www.youtube.com/@fraynelson",
+      "match_labels": ["Canal Fray Nelson Medina"]
+    },
+    {
+      "key": "hablarconjesus",
+      "name": "Hablar con Jesús — P. Juan Carlos Vásconez",
+      "channel_url": "https://www.youtube.com/@hablarconjesus",
+      "match_labels": ["Canal Padre Juan Carlos Vásconez", "Canal Hablar con Jesús"]
+    },
+    {
+      "key": "barron",
+      "name": "Robert Barron",
+      "channel_url": "https://www.youtube.com/@WOF-ES",
+      "match_labels": ["Canal Robert Barron"]
+    },
+    {
+      "key": "romanelli",
+      "name": "P. Gabriel Romanelli",
+      "channel_url": "https://www.youtube.com/@P.GabrielRomanelli",
+      "match_labels": ["Canal P. Gabriel Romanelli", "Canal Gabriel Romanelli"]
+    }
+  ]
+}
