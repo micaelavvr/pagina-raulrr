@@ -1,301 +1,233 @@
 #!/usr/bin/env python3
-"""Actualización automatizada de los videos de Mundo Católico.
+"""Mundo Católico: últimos videos normales de 12 canales por YouTube Data API v3.
 
-Origen: RSS público de YouTube (se intenta primero lista de videos normales UULF).
-Validación: yt-dlp consulta metadatos públicos; NO descarga videos.
-Fallback: pestaña /videos del canal cuando RSS no está disponible.
-Seguridad editorial: ante fallos o metadatos incompletos NO cambia el video guardado.
+No descarga videos, no modifica HTML/CSS y jamás escribe credenciales en JSON.
+Si una consulta falla, preserva el video previamente validado.
 """
 from __future__ import annotations
 
-import argparse
 import json
 import logging
+import os
 import re
 import sys
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlencode
 
 import requests
-import yt_dlp
 
 ROOT = Path(__file__).resolve().parents[1]
-CONFIG_PATH = ROOT / "config" / "canales.json"
-OUTPUT_PATH = ROOT / "data" / "videos.json"
+SETTINGS_FILE = ROOT / "config/canales.json"
+DATA_FILE = ROOT / "data/videos.json"
+API_BASE = "https://www.googleapis.com/youtube/v3"
+CHANNEL_RE = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
+VIDEO_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+ISO_DURATION_RE = re.compile(r"^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$")
 LOG = logging.getLogger("mundo-catolico")
-VALID_CHANNEL_ID = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
-VALID_VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
-YOUTUBE_NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
 def load_json(path: Path) -> dict[str, Any]:
-    with path.open("r", encoding="utf-8") as handle:
-        return json.load(handle)
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
-def utc_string(timestamp: Any = None, upload_date: Any = None) -> str:
-    if isinstance(timestamp, (int, float)) and timestamp > 0:
-        return datetime.fromtimestamp(timestamp, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    if isinstance(upload_date, str) and re.fullmatch(r"\d{8}", upload_date):
-        return f"{upload_date[:4]}-{upload_date[4:6]}-{upload_date[6:]}T00:00:00Z"
-    return ""
-
-
-def parse_feed(xml_text: str) -> list[dict[str, str]]:
-    """Analiza Atom de YouTube. No inventa videos si el XML está vacío."""
-    root = ET.fromstring(xml_text)
-    results: list[dict[str, str]] = []
-    seen: set[str] = set()
-    for entry in root.findall("atom:entry", YOUTUBE_NS):
-        video_id = (entry.findtext("yt:videoId", default="", namespaces=YOUTUBE_NS) or "").strip()
-        if not VALID_VIDEO_ID.fullmatch(video_id) or video_id in seen:
-            continue
-        seen.add(video_id)
-        results.append({
-            "video_id": video_id,
-            "title": entry.findtext("atom:title", default="", namespaces=YOUTUBE_NS) or "",
-            "published_at": entry.findtext("atom:published", default="", namespaces=YOUTUBE_NS) or "",
-        })
-    results.sort(key=lambda item: item["published_at"], reverse=True)
-    return results
-
-
-def extract_channel_id(html: str) -> str | None:
-    patterns = [
-        r'"externalId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
-        r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
-        r'<meta\s+itemprop="channelId"\s+content="(UC[A-Za-z0-9_-]{22})"',
-        r'<link[^>]+href="https://www\.youtube\.com/channel/(UC[A-Za-z0-9_-]{22})"',
-    ]
-    for pattern in patterns:
-        match = re.search(pattern, html)
-        if match and VALID_CHANNEL_ID.fullmatch(match.group(1)):
-            return match.group(1)
-    return None
-
-
-def make_session() -> requests.Session:
-    session = requests.Session()
-    session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; MundoCatolicoRSS/1.0)"})
-    return session
-
-
-def get_channel_id(channel: dict[str, Any], previous: dict[str, Any], session: requests.Session) -> str | None:
-    for item in (channel.get("channel_id"), previous.get("channel_id")):
-        if isinstance(item, str) and VALID_CHANNEL_ID.fullmatch(item):
-            return item
-
-    # Resuelve @handle a UC... en la primera ejecución. El ID se guarda para las siguientes.
+def api_get(session: requests.Session, endpoint: str, key: str, **params: Any) -> dict[str, Any]:
+    params["key"] = key
     try:
-        response = session.get(channel["channel_url"].rstrip("/") + "/videos", timeout=(8, 20))
-        response.raise_for_status()
-        channel_id = extract_channel_id(response.text)
-        if channel_id:
-            return channel_id
-    except requests.RequestException as exc:
-        LOG.warning("No se pudo resolver el handle de %s mediante HTTP: %s", channel["key"], exc)
-    return None
-
-
-def rss_candidates(channel_id: str, session: requests.Session, limit: int) -> list[dict[str, str]]:
-    playlist_id = "UULF" + channel_id[2:]
-    endpoints = [
-        ("videos normales", "playlist_id", playlist_id),
-        ("canal general", "channel_id", channel_id),
-    ]
-    for label, param, value in endpoints:
-        url = "https://www.youtube.com/feeds/videos.xml?" + urlencode({param: value})
+        resp = session.get(f"{API_BASE}/{endpoint}", params=params, timeout=(10, 30))
+        resp.raise_for_status()
+        result = resp.json()
+        if not isinstance(result, dict):
+            raise ValueError("Respuesta JSON no válida")
+        return result
+    except requests.HTTPError as exc:
+        status = getattr(exc.response, "status_code", "?")
+        message = ""
         try:
-            response = session.get(url, timeout=(8, 20))
-            response.raise_for_status()
-            entries = parse_feed(response.text)
-            if entries:
-                LOG.info("Feed %s: %s videos encontrados", label, len(entries))
-                return entries[:limit]
-            LOG.warning("Feed %s sin entradas; se intenta el siguiente", label)
-        except (requests.RequestException, ET.ParseError) as exc:
-            LOG.warning("Feed %s falló: %s", label, exc)
-    return []
+            details = exc.response.json().get("error", {})
+            message = str(details.get("message", ""))[:250]
+        except (ValueError, AttributeError, TypeError):
+            pass
+        raise RuntimeError(f"YouTube API {endpoint}: HTTP {status}. {message}") from exc
 
 
-def ydl_options(*, flat: bool = False, limit: int = 15) -> dict[str, Any]:
-    return {
-        "quiet": True,
-        "no_warnings": True,
-        "skip_download": True,
-        "ignoreerrors": True,
-        "noplaylist": not flat,
-        "extract_flat": "in_playlist" if flat else False,
-        "playlistend": limit if flat else None,
-        "socket_timeout": 20,
-        "retries": 1,
-        "extractor_retries": 1,
-    }
+def duration_seconds(value: str | None) -> int:
+    match = ISO_DURATION_RE.fullmatch(value or "")
+    if not match:
+        return 0
+    days, hours, minutes, seconds = (int(s or 0) for s in match.groups())
+    return days * 86400 + hours * 3600 + minutes * 60 + seconds
 
 
-def fallback_channel_videos(channel: dict[str, Any], limit: int) -> tuple[list[dict[str, str]], str | None]:
-    """La pestaña /videos es el respaldo si RSS no funciona o no tiene videos válidos."""
-    url = channel["channel_url"].rstrip("/") + "/videos"
-    try:
-        with yt_dlp.YoutubeDL(ydl_options(flat=True, limit=limit)) as ydl:
-            info = ydl.extract_info(url, download=False)
-        if not isinstance(info, dict):
-            return [], None
-        channel_id = info.get("channel_id") or info.get("id")
-        if not isinstance(channel_id, str) or not VALID_CHANNEL_ID.fullmatch(channel_id):
-            channel_id = None
-        candidates = []
-        for item in (info.get("entries") or [])[:limit]:
-            if not isinstance(item, dict):
-                continue
-            video_id = item.get("id")
-            if isinstance(video_id, str) and VALID_VIDEO_ID.fullmatch(video_id):
-                candidates.append({
-                    "video_id": video_id,
-                    "title": item.get("title") or "",
-                    "published_at": utc_string(item.get("timestamp"), item.get("upload_date")),
-                })
-        return candidates, channel_id
-    except Exception as exc:
-        LOG.warning("Respaldo /videos de %s falló: %s", channel["key"], exc)
-        return [], None
-
-
-def is_eligible_metadata(info: dict[str, Any], min_seconds: int) -> bool:
-    """Shorts <= 180 s: filtrado aproximado por duración, no API oficial de Shorts."""
-    if not isinstance(info, dict):
+def valid_video(video: dict[str, Any], *, channel_id: str, min_seconds: int) -> bool:
+    snippet = video.get("snippet") or {}
+    status = video.get("status") or {}
+    stream = video.get("liveStreamingDetails") or {}
+    details = video.get("contentDetails") or {}
+    if snippet.get("channelId") != channel_id:
         return False
-    duration = info.get("duration")
-    if not isinstance(duration, (int, float)) or duration < min_seconds:
-        return False  # nunca aceptar contenido con duración desconocida
-    live_status = str(info.get("live_status") or "").lower()
-    if live_status in {"is_live", "is_upcoming", "post_live"}:
+    if duration_seconds(details.get("duration")) < min_seconds:
         return False
-    if info.get("is_live") is True or info.get("is_upcoming") is True:
+    if snippet.get("liveBroadcastContent") in ("live", "upcoming"):
         return False
-    if str(info.get("availability") or "").lower() in {"private", "subscriber_only", "premium_only"}:
+    # Descarta directos iniciados sin terminar. Grabaciones finalizadas se permiten.
+    if stream.get("actualStartTime") and not stream.get("actualEndTime"):
         return False
-    if info.get("playable_in_embed") is False:
+    if status.get("privacyStatus") not in (None, "public"):
+        return False
+    if status.get("embeddable") is False:
+        return False
+    if status.get("uploadStatus") not in (None, "processed"):
         return False
     return True
 
 
-def validate_video(candidate: dict[str, str], min_seconds: int) -> dict[str, Any] | None:
-    video_id = candidate.get("video_id")
-    if not isinstance(video_id, str) or not VALID_VIDEO_ID.fullmatch(video_id):
-        return None
-    try:
-        with yt_dlp.YoutubeDL(ydl_options()) as ydl:
-            info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
-    except Exception as exc:
-        LOG.warning("Metadatos de %s inaccesibles: %s", video_id, exc)
-        return None
-    if not is_eligible_metadata(info, min_seconds):
-        return None
-
-    published = candidate.get("published_at") or utc_string(info.get("timestamp"), info.get("upload_date"))
-    if published and not published.endswith("Z") and "+" not in published:
-        # RSS suele incluir +00:00; solo normalizamos casos sin zona.
-        published += "Z"
-    return {
-        "video_id": video_id,
-        "title": str(info.get("title") or candidate.get("title") or "Video del canal"),
-        "url": f"https://www.youtube.com/watch?v={video_id}",
-        "published_at": published,
-        "duration_seconds": int(info["duration"]),
-    }
+def ids_in_chunks(values: list[str], size: int = 50) -> list[list[str]]:
+    return [values[i:i + size] for i in range(0, len(values), size)]
 
 
-def update_one(channel: dict[str, Any], existing: dict[str, Any], session: requests.Session,
-               min_seconds: int, limit: int) -> dict[str, Any]:
-    key = channel["key"]
-    previous = existing.get(key) if isinstance(existing.get(key), dict) else {}
-    result = dict(previous)
-    channel_id = get_channel_id(channel, previous, session)
-    candidates: list[dict[str, str]] = []
-    if channel_id:
-        candidates = rss_candidates(channel_id, session, limit)
-    else:
-        LOG.warning("%s: sin ID de canal. Intentando respaldo /videos.", key)
-
-    def select_new(candidates_list: list[dict[str, str]]) -> dict[str, Any] | None:
-        for candidate in candidates_list:
-            # No hace falta volver a comprobar el video actual si ya pasó la validación.
-            if candidate["video_id"] == previous.get("video_id"):
-                return None
-            selected = validate_video(candidate, min_seconds)
-            if selected:
-                old_date, new_date = previous.get("published_at", ""), selected.get("published_at", "")
-                # Evitar volver a un video anterior por desorden del feed o datos incompletos.
-                if old_date and new_date and new_date < old_date:
-                    LOG.info("%s: candidato anterior al actual; sin cambios", key)
-                    return None
-                if old_date and not new_date:
-                    LOG.warning("%s: sin fecha de publicación; se conserva el actual", key)
-                    return None
-                return selected
+def latest_for_channel(session: requests.Session, key: str, api_key: str,
+                       channel_id: str, uploads_id: str, min_seconds: int,
+                       max_candidates: int) -> dict[str, Any] | None:
+    # Se obtiene la lista de subidas con playlistItems.list (barato).
+    response = api_get(session, "playlistItems", api_key,
+                       part="contentDetails,snippet", playlistId=uploads_id,
+                       maxResults=min(50, max_candidates))
+    candidates = []
+    for item in response.get("items") or []:
+        video_id = (item.get("contentDetails") or {}).get("videoId")
+        if isinstance(video_id, str) and VIDEO_RE.fullmatch(video_id):
+            candidates.append({
+                "video_id": video_id,
+                "published_at": ((item.get("snippet") or {}).get("publishedAt") or ""),
+            })
+    if not candidates:
+        LOG.warning("PENDIENTE %s: playlist de subidas sin videos", key)
         return None
 
-    selected = select_new(candidates)
-    # Si el feed no permitió encontrar uno válido, intentar pestaña pública de videos normales.
-    if not selected and not any(c["video_id"] == previous.get("video_id") for c in candidates):
-        fallback, discovered_id = fallback_channel_videos(channel, limit)
-        if not channel_id:
-            channel_id = discovered_id
-        selected = select_new(fallback)
+    # videos.list devuelve duración, estado de emisión y permiso de inserción.
+    by_id: dict[str, dict[str, Any]] = {}
+    for batch in ids_in_chunks([item["video_id"] for item in candidates]):
+        data = api_get(session, "videos", api_key,
+                       part="snippet,contentDetails,status,liveStreamingDetails",
+                       id=",".join(batch), maxResults=50)
+        for item in data.get("items") or []:
+            if isinstance(item.get("id"), str):
+                by_id[item["id"]] = item
 
-    if channel_id:
-        result["channel_id"] = channel_id
-    if selected:
-        result.update(selected)
-        LOG.info("ACTUALIZADO %s → %s (%s s)", key, selected["video_id"], selected["duration_seconds"])
-    elif result.get("video_id"):
-        LOG.info("SIN CAMBIO %s → %s", key, result["video_id"])
-    else:
-        LOG.warning("PENDIENTE %s: aún no hay un video validado; se mantiene el iframe HTML existente", key)
-    return result
+    # La playlist suele llegar en orden inverso, pero usamos fechas originales
+    # para evitar elegir un elemento atrasado por reordenamiento de YouTube.
+    options: list[dict[str, Any]] = []
+    for candidate in candidates:
+        item = by_id.get(candidate["video_id"])
+        if not item or not valid_video(item, channel_id=channel_id, min_seconds=min_seconds):
+            continue
+        snippet = item["snippet"]
+        published = snippet.get("publishedAt") or candidate["published_at"]
+        options.append({
+            "video_id": candidate["video_id"],
+            "title": snippet.get("title") or "Video del canal",
+            "url": f'https://www.youtube.com/watch?v={candidate["video_id"]}',
+            "published_at": published,
+            "duration_seconds": duration_seconds((item.get("contentDetails") or {}).get("duration")),
+        })
+    if not options:
+        LOG.warning("PENDIENTE %s: no hay videos normales válidos entre %s publicaciones", key, len(candidates))
+        return None
+    options.sort(key=lambda item: item["published_at"], reverse=True)
+    return options[0]
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Actualiza data/videos.json desde YouTube")
-    parser.add_argument("--dry-run", action="store_true", help="Comprueba sin guardar cambios")
-    args = parser.parse_args()
-
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
-    settings = load_json(CONFIG_PATH)
-    state = load_json(OUTPUT_PATH) if OUTPUT_PATH.exists() else {"schema_version": 1, "channels": {}}
+    api_key = os.getenv("YOUTUBE_API_KEY", "").strip()
+    if not api_key:
+        LOG.error("Falta YOUTUBE_API_KEY. Agrégala en GitHub > Settings > Secrets and variables > Actions. No se actualizó ningún video.")
+        return 2
+    config = load_json(SETTINGS_FILE)
+    state = load_json(DATA_FILE) if DATA_FILE.exists() else {"schema_version": 1, "channels": {}}
+    state.setdefault("schema_version", 1)
     state.setdefault("channels", {})
-    old_json = json.dumps(state, ensure_ascii=False, sort_keys=True)
-    existing = state["channels"]
-    session = make_session()
-    min_seconds = int(settings.get("min_duration_seconds", 181))
-    limit = max(1, min(30, int(settings.get("max_candidates_per_channel", 15))))
+    channels_state = state["channels"]
+    old_text = json.dumps(state, ensure_ascii=False, sort_keys=True)
+    channels = config["channels"]
+    min_seconds = max(181, int(config.get("min_duration_seconds", 181)))
+    max_candidates = 50  # examinar hasta 50 subidas: algunos canales publican muchos Shorts entre videos normales
+    session = requests.Session()
 
-    for channel in settings["channels"]:
-        LOG.info("===== %s =====", channel["name"])
+    ids: list[str] = []
+    for channel in channels:
+        previous = channels_state.get(channel["key"], {})
+        channel_id = channel.get("channel_id") or previous.get("channel_id")
+        if isinstance(channel_id, str) and CHANNEL_RE.fullmatch(channel_id):
+            ids.append(channel_id)
+    ids = list(dict.fromkeys(ids))
+    if not ids:
+        LOG.error("No hay IDs UC... válidos en data/videos.json o config/canales.json.")
+        return 2
+
+    # Una petición para obtener las 12 playlists de subidas.
+    try:
+        data = api_get(session, "channels", api_key, part="contentDetails", id=",".join(ids), maxResults=50)
+    except Exception as exc:
+        LOG.error("No se pudo consultar la YouTube Data API: %s", exc)
+        return 2
+    uploads = {
+        item["id"]: (item.get("contentDetails") or {}).get("relatedPlaylists", {}).get("uploads")
+        for item in data.get("items") or []
+        if isinstance(item.get("id"), str)
+    }
+
+    failures = 0
+    for channel in channels:
+        key = channel["key"]
+        previous = channels_state.get(key, {})
+        channel_id = channel.get("channel_id") or previous.get("channel_id")
+        if not isinstance(channel_id, str) or not CHANNEL_RE.fullmatch(channel_id):
+            LOG.warning("PENDIENTE %s: falta channel_id UC...", key)
+            failures += 1
+            continue
+        uploads_id = uploads.get(channel_id)
+        if not uploads_id:
+            LOG.warning("PENDIENTE %s: la API no devolvió playlist para el ID de canal %s", key, channel_id)
+            failures += 1
+            continue
         try:
-            record = update_one(channel, existing, session, min_seconds, limit)
-            if record:  # sin datos no se agrega un bloque vacío
-                existing[channel["key"]] = record
+            selected = latest_for_channel(session, key, api_key, channel_id, uploads_id,
+                                          min_seconds, max_candidates)
         except Exception as exc:
-            LOG.exception("Error procesando %s, se conserva el dato previo: %s", channel["key"], exc)
+            LOG.error("ERROR %s: %s", key, exc)
+            failures += 1
+            continue
+        if not selected:
+            continue
+        prior_time = previous.get("published_at") or ""
+        if prior_time and selected["published_at"] and selected["published_at"] < prior_time:
+            LOG.info("SIN CAMBIO %s: el candidato encontrado es más antiguo", key)
+            continue
+        if previous.get("video_id") == selected["video_id"]:
+            LOG.info("SIN CAMBIO %s: %s", key, selected["video_id"])
+            continue
+        channels_state[key] = {**previous, "channel_id": channel_id, **selected}
+        LOG.info("ACTUALIZADO %s → %s (%ss)", key, selected["video_id"], selected["duration_seconds"])
 
-    new_json = json.dumps(state, ensure_ascii=False, sort_keys=True)
-    if old_json != new_json:
-        if args.dry_run:
-            LOG.info("SIMULACIÓN: hay cambios que podrían guardarse")
-        else:
-            OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-            OUTPUT_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            LOG.info("Guardado %s", OUTPUT_PATH.relative_to(ROOT))
+    # No escribir timestamps cambiantes: solo hacer commit si cambió un video.
+    if json.dumps(state, ensure_ascii=False, sort_keys=True) != old_text:
+        DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+        DATA_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        LOG.info("Guardado %s", DATA_FILE.relative_to(ROOT))
     else:
-        LOG.info("No hay actualizaciones. GitHub no creará un commit.")
+        LOG.info("Sin novedades: no se creó ningún cambio en JSON")
 
-    valid = sum(bool(x.get("video_id")) for x in existing.values() if isinstance(x, dict))
-    LOG.info("Videos validados disponibles: %s de %s", valid, len(settings["channels"]))
+    valid_count = sum(bool((channels_state.get(c["key"]) or {}).get("video_id")) for c in channels)
+    LOG.info("Videos validados disponibles: %s de %s", valid_count, len(channels))
+    if failures:
+        LOG.warning("Canales con fallos de consulta/identificación: %s", failures)
+    # Si ninguno se validó y seguimos sin videos, el workflow debe mostrar fallo,
+    # no un éxito engañoso como antes.
+    if valid_count == 0:
+        LOG.error("NINGÚN VIDEO VALIDADO. Verifica permisos/cuota API e IDs de canales.")
+        return 1
     return 0
 
 

@@ -2,7 +2,6 @@ name: Actualizar videos de canales catolicos
 
 on:
   schedule:
-    # Cada 3 horas (UTC). GitHub puede demorar algunas ejecuciones.
     - cron: "17 */3 * * *"
   workflow_dispatch:
 
@@ -16,29 +15,28 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
 
     steps:
       - name: Descargar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           persist-credentials: true
 
       - name: Instalar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
-      # YouTube utiliza comprobaciones JavaScript; Deno da soporte a yt-dlp-ejs.
-      - name: Instalar Deno
-        uses: denoland/setup-deno@v2
-        with:
-          deno-version: v2.x
 
       - name: Instalar dependencias
         run: python -m pip install -r scripts/requirements.txt
 
-      - name: Revisar canales de YouTube
+      - name: Probar filtros
+        run: python -m unittest discover -s scripts -p 'test_api_*.py' -v
+
+      - name: Revisar canales mediante YouTube Data API
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python scripts/actualizar_videos.py
 
       - name: Guardar videos nuevos en GitHub
@@ -47,7 +45,7 @@ jobs:
         run: |
           git add data/videos.json
           if git diff --cached --quiet; then
-            echo "No hay cambios."
+            echo "Sin cambios de video."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git config user.name "mundo-catolico-bot"
@@ -57,9 +55,7 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      # Opcional: si Netlify no despliega los commits del bot, crear un Build Hook
-      # en Netlify y guardar la URL en GitHub Secrets como NETLIFY_BUILD_HOOK_URL.
-      - name: Avisar a Netlify (solo si hay Build Hook configurado)
+      - name: Avisar a Netlify (si tienes Build Hook)
         if: steps.publish.outputs.changed == 'true'
         env:
           NETLIFY_BUILD_HOOK_URL: ${{ secrets.NETLIFY_BUILD_HOOK_URL }}
@@ -67,5 +63,5 @@ jobs:
           if [ -n "$NETLIFY_BUILD_HOOK_URL" ]; then
             curl --fail --silent --show-error --retry 2 -X POST "$NETLIFY_BUILD_HOOK_URL"
           else
-            echo "Sin Build Hook: Netlify deberia desplegar al detectar el commit en la rama publicada."
+            echo "Netlify puede desplegar automáticamente desde GitHub."
           fi
