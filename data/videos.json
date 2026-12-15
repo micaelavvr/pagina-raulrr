@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "in0_oIIsb28",
-      "title": "Las calles, los santuarios y los santos del Papa Francisco",
-      "url": "https://www.youtube.com/watch?v=in0_oIIsb28",
-      "published_at": "2026-12-14T11:33:10Z",
-      "duration_seconds": 1568
+      "video_id": "s-01aJe00nU",
+      "title": "El 90 cumpleaños del papa Francisco",
+      "url": "https://www.youtube.com/watch?v=s-01aJe00nU",
+      "published_at": "2026-12-15T09:00:04Z",
+      "duration_seconds": 339
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "U1RXtYLm80k",
-      "title": "Laudes - Lunes III Semana de Adviento",
-      "url": "https://www.youtube.com/watch?v=U1RXtYLm80k",
-      "published_at": "2026-12-14T10:00:33Z",
-      "duration_seconds": 885
+      "video_id": "DBRR_C2xSew",
+      "title": "Laudes - Martes III Semana de Adviento",
+      "url": "https://www.youtube.com/watch?v=DBRR_C2xSew",
+      "published_at": "2026-12-15T10:00:21Z",
+      "duration_seconds": 952
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -27,19 +27,19 @@
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
-      "video_id": "hk3Qvl3KOuc",
-      "title": "Pedir la bendición / Chantaje inmoral en Venezuela / Fallecimiento Wilson Tamayo (14-12-2026)",
-      "url": "https://www.youtube.com/watch?v=hk3Qvl3KOuc",
-      "published_at": "2026-12-14T09:14:33Z",
-      "duration_seconds": 3392
+      "video_id": "9GDuebXxVeI",
+      "title": "Homilía 15.12.2026 / Martes de la 3ª semana de Adviento",
+      "url": "https://www.youtube.com/watch?v=9GDuebXxVeI",
+      "published_at": "2026-12-15T05:00:27Z",
+      "duration_seconds": 222
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "2RnP7HZmEyo",
-      "title": "La Santa Misa de Hoy | San Juan de la Cruz, presbítero  | 14-12-2026 | Pbro. Javier Martín, FM",
-      "url": "https://www.youtube.com/watch?v=2RnP7HZmEyo",
-      "published_at": "2026-12-14T10:01:40Z",
-      "duration_seconds": 1463
+      "video_id": "2YcDgmsYcUw",
+      "title": "La Santa Misa de Hoy | Martes, III semana de Adviento (15-12-2026) | Pbro. Javier Martín, FM",
+      "url": "https://www.youtube.com/watch?v=2YcDgmsYcUw",
+      "published_at": "2026-12-15T10:04:55Z",
+      "duration_seconds": 1459
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -51,11 +51,11 @@
     },
     "ariel": {
       "channel_id": "UCLOVejlTsRiKNXUJEjP070Q",
-      "video_id": "PIAEsO9educ",
-      "title": "14 de diciembre del 2026. Lunes de la tercera semana de Adviento.",
-      "url": "https://www.youtube.com/watch?v=PIAEsO9educ",
-      "published_at": "2026-12-14T03:45:51Z",
-      "duration_seconds": 483
+      "video_id": "mdCb3uq3ye8",
+      "title": "15 de diciembre del 2026. Martes de la tercera semana de Adviento.",
+      "url": "https://www.youtube.com/watch?v=mdCb3uq3ye8",
+      "published_at": "2026-12-15T09:56:14Z",
+      "duration_seconds": 372
     },
     "percy": {
       "channel_id": "UCFncfuB-CNzDyipIuQtVh4w",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "JYyK8kh0DwQ",
-      "title": "¡LA GRACIA! Lunes, 14 de diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=JYyK8kh0DwQ",
-      "published_at": "2026-12-14T10:30:07Z",
-      "duration_seconds": 542
+      "video_id": "UtCFQjXDQVY",
+      "title": "¡LA GRACIA! Martes, 15 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=UtCFQjXDQVY",
+      "published_at": "2026-12-15T10:30:09Z",
+      "duration_seconds": 441
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "K2Irfn8TwEY",
-      "title": "El precio de la verdad  (14-12-26)",
-      "url": "https://www.youtube.com/watch?v=K2Irfn8TwEY",
-      "published_at": "2026-12-13T21:28:32Z",
-      "duration_seconds": 669
+      "video_id": "bZ5qLqHejc8",
+      "title": "Obras son amores y no buenas razones (15-12-26)",
+      "url": "https://www.youtube.com/watch?v=bZ5qLqHejc8",
+      "published_at": "2026-12-15T00:17:34Z",
+      "duration_seconds": 678
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "cplro06siAI",
-      "title": "muertos... recemos por el fin de la guerra [13 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=cplro06siAI",
-      "published_at": "2026-12-13T18:07:06Z",
-      "duration_seconds": 514
+      "video_id": "FcxZWNckUDI",
+      "title": "El hombre necesita consejos [14 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=FcxZWNckUDI",
+      "published_at": "2026-12-14T19:03:53Z",
+      "duration_seconds": 261
     }
   }
 }
