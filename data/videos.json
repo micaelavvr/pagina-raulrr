@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "GwsZtKW1LhY",
-      "title": "EN DIRECTO | Audiencia General del Papa León XIV desde el Vaticano | 16 de Diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=GwsZtKW1LhY",
-      "published_at": "2026-12-16T22:49:56Z",
-      "duration_seconds": 3240
+      "video_id": "c7471NJJRHc",
+      "title": "El Papa Francisco y Santa María Magdalena",
+      "url": "https://www.youtube.com/watch?v=c7471NJJRHc",
+      "published_at": "2026-12-17T09:00:06Z",
+      "duration_seconds": 307
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "efuVp0vodYc",
-      "title": "Presentación del Libro Abramos el Corazón",
-      "url": "https://www.youtube.com/watch?v=efuVp0vodYc",
-      "published_at": "2026-12-17T03:24:54Z",
-      "duration_seconds": 871
+      "video_id": "iU2k5k_iBAg",
+      "title": "Laudes - 17 de diciembre",
+      "url": "https://www.youtube.com/watch?v=iU2k5k_iBAg",
+      "published_at": "2026-12-17T10:00:06Z",
+      "duration_seconds": 866
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "Wi9RoACp8Lc",
-      "title": "Acompaña a María de Nazaret a Belén. Día 1. | Homilía, Feria Tiempo de Adviento | P. Santiago M",
-      "url": "https://www.youtube.com/watch?v=Wi9RoACp8Lc",
-      "published_at": "2026-12-17T06:00:12Z",
-      "duration_seconds": 920
+      "video_id": "xSLcW-INPEg",
+      "title": "La Santa Misa de Hoy | Jueves, III semana de Adviento (17-12-2026) | Pbro. Javier Martín, FM",
+      "url": "https://www.youtube.com/watch?v=xSLcW-INPEg",
+      "published_at": "2026-12-17T09:44:22Z",
+      "duration_seconds": 1469
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -67,11 +67,11 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "sEFBvSg1Hh8",
-      "title": "Palabras para un SACERDOTE DESGANADO [Retiro Sacerdotal, 3 de 8]",
-      "url": "https://www.youtube.com/watch?v=sEFBvSg1Hh8",
-      "published_at": "2026-12-17T00:15:13Z",
-      "duration_seconds": 5681
+      "video_id": "Q-sl0yqA87U",
+      "title": "¡LA GRACIA! Jueves, 17 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=Q-sl0yqA87U",
+      "published_at": "2026-12-17T10:30:08Z",
+      "duration_seconds": 427
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
