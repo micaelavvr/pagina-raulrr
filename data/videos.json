@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "Rbfcqij7GPg",
-      "title": "Terra Santa News Capítulo VIII",
-      "url": "https://www.youtube.com/watch?v=Rbfcqij7GPg",
-      "published_at": "2026-12-16T17:00:17Z",
-      "duration_seconds": 1318
+      "video_id": "GwsZtKW1LhY",
+      "title": "EN DIRECTO | Audiencia General del Papa León XIV desde el Vaticano | 16 de Diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=GwsZtKW1LhY",
+      "published_at": "2026-12-16T22:49:56Z",
+      "duration_seconds": 3240
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "831kqyJ8IWQ",
-      "title": "Laudes - Miércoles de la III Semana de Adviento",
-      "url": "https://www.youtube.com/watch?v=831kqyJ8IWQ",
-      "published_at": "2026-12-16T10:00:12Z",
-      "duration_seconds": 954
+      "video_id": "4TbKfd18CZI",
+      "title": "Audiencia General del Papa León XIV - 16 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=4TbKfd18CZI",
+      "published_at": "2026-12-16T22:31:33Z",
+      "duration_seconds": 3356
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "h5BRAzffNbs",
-      "title": "Santa Misa de Hoy | Miércoles III Semana de Adviento (16-12-2026) | Pbro. Santiago Martín, FM",
-      "url": "https://www.youtube.com/watch?v=h5BRAzffNbs",
-      "published_at": "2026-12-16T06:00:23Z",
-      "duration_seconds": 1667
+      "video_id": "aCUN2lfxR1w",
+      "title": "Homilía│ Martes, III semana de Adviento 15.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
+      "url": "https://www.youtube.com/watch?v=aCUN2lfxR1w",
+      "published_at": "2026-12-16T17:59:45Z",
+      "duration_seconds": 440
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "wzV859ggxv8",
-      "title": "¡LA GRACIA! Miércoles, 16 diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=wzV859ggxv8",
-      "published_at": "2026-12-16T10:30:07Z",
-      "duration_seconds": 376
+      "video_id": "OCEAVIrDF5g",
+      "title": "Una Novena de Navidad, Día 1: EL PLAN ORIGINAL DE DIOS",
+      "url": "https://www.youtube.com/watch?v=OCEAVIrDF5g",
+      "published_at": "2026-12-16T17:15:08Z",
+      "duration_seconds": 1126
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "yQkKgL5jLQU",
-      "title": "Para llegar a todos (16-12-26)",
-      "url": "https://www.youtube.com/watch?v=yQkKgL5jLQU",
-      "published_at": "2026-12-16T02:30:45Z",
-      "duration_seconds": 701
+      "video_id": "iTmjEmxwZ9k",
+      "title": "El hombre que llevaba las cuentas (17-12-26)",
+      "url": "https://www.youtube.com/watch?v=iTmjEmxwZ9k",
+      "published_at": "2026-12-17T00:06:31Z",
+      "duration_seconds": 757
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "kZGeQdcjIQ4",
-      "title": "Como vivimos la Navidad en Gaza [15 Dic] – Cristianos en Gaza - P Luis Montes",
-      "url": "https://www.youtube.com/watch?v=kZGeQdcjIQ4",
-      "published_at": "2026-12-15T18:09:35Z",
-      "duration_seconds": 598
+      "video_id": "84cm6Qm_O0M",
+      "title": "Navidad en el kindergarten [16 Dic] – Cristianos en Gaza - Hna. Maravillas y Hna. Emperatriz",
+      "url": "https://www.youtube.com/watch?v=84cm6Qm_O0M",
+      "published_at": "2026-12-16T21:45:51Z",
+      "duration_seconds": 266
     }
   }
 }
