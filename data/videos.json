@@ -3,11 +3,11 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "vXPytlfWckQ",
-      "title": "EN DIRECTO | Angelus del Papa León XIV desde el Vaticano | 20 Diciembre 2026",
-      "url": "https://www.youtube.com/watch?v=vXPytlfWckQ",
-      "published_at": "2026-12-20T23:17:19Z",
-      "duration_seconds": 1096
+      "video_id": "4CTf-ibsdnI",
+      "title": "El Pesebre de Occidente y la historia del Santo Belén",
+      "url": "https://www.youtube.com/watch?v=4CTf-ibsdnI",
+      "published_at": "2026-12-21T13:00:08Z",
+      "duration_seconds": 495
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
@@ -19,11 +19,11 @@
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "PDrTxasE7F8",
-      "title": "Hoy es el día del Señor, Padre Carlos Rosell - Lucas 1, 26-38 - La Anunciación.🙏😇✝💪 (20-12-2026)",
-      "url": "https://www.youtube.com/watch?v=PDrTxasE7F8",
-      "published_at": "2026-12-20T15:46:09Z",
-      "duration_seconds": 881
+      "video_id": "4jz2v0OTZWY",
+      "title": "Evangelio día Lunes 21/12/26 - Padre Carlos Rosell - Lucas 1, 39-45 - La Visitación.",
+      "url": "https://www.youtube.com/watch?v=4jz2v0OTZWY",
+      "published_at": "2026-12-21T13:59:04Z",
+      "duration_seconds": 802
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "TfZLLVaMwHg",
-      "title": "La Santa Misa de Hoy | Feria de Adviento (21-12-2026) | Pbro. Javier Martín, FM",
-      "url": "https://www.youtube.com/watch?v=TfZLLVaMwHg",
-      "published_at": "2026-12-21T09:55:44Z",
-      "duration_seconds": 1455
+      "video_id": "lOzswInQqZM",
+      "title": "Homilía│ IV Domingo de Adviento 20.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
+      "url": "https://www.youtube.com/watch?v=lOzswInQqZM",
+      "published_at": "2026-12-21T20:13:26Z",
+      "duration_seconds": 801
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -67,11 +67,11 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "993cddCV0wM",
-      "title": "¡LA GRACIA! Lunes, 21 de diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=993cddCV0wM",
-      "published_at": "2026-12-21T10:30:08Z",
-      "duration_seconds": 372
+      "video_id": "Nib6gglyTJk",
+      "title": "Una Novena de Navidad, Día 6 - EL PRECURSOR",
+      "url": "https://www.youtube.com/watch?v=Nib6gglyTJk",
+      "published_at": "2026-12-21T17:15:08Z",
+      "duration_seconds": 1250
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "5orh8nAtFYg",
-      "title": "Los Planes de Dios [20 Dic] – Cristianos en Gaza - P Luis Montes",
-      "url": "https://www.youtube.com/watch?v=5orh8nAtFYg",
-      "published_at": "2026-12-20T19:57:11Z",
-      "duration_seconds": 860
+      "video_id": "UT-iQMWVtaM",
+      "title": "Volviendo al Adviento [21 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=UT-iQMWVtaM",
+      "published_at": "2026-12-21T20:00:34Z",
+      "duration_seconds": 573
     }
   }
 }
