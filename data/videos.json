@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "CQZFDuKZxEc",
-      "title": "Terra Santa News Capítulo X",
-      "url": "https://www.youtube.com/watch?v=CQZFDuKZxEc",
-      "published_at": "2026-12-20T17:00:08Z",
-      "duration_seconds": 1292
+      "video_id": "vXPytlfWckQ",
+      "title": "EN DIRECTO | Angelus del Papa León XIV desde el Vaticano | 20 Diciembre 2026",
+      "url": "https://www.youtube.com/watch?v=vXPytlfWckQ",
+      "published_at": "2026-12-20T23:17:19Z",
+      "duration_seconds": 1096
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "RFYxayeibEI",
-      "title": "Laudes - 20 de diciembre (Feria Privilegiada 2026)",
-      "url": "https://www.youtube.com/watch?v=RFYxayeibEI",
-      "published_at": "2026-12-20T10:00:17Z",
-      "duration_seconds": 979
+      "video_id": "nVEA05aot74",
+      "title": "Ángelus con el Papa León XIV - Domingo 20 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=nVEA05aot74",
+      "published_at": "2026-12-20T23:16:20Z",
+      "duration_seconds": 1070
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -51,11 +51,11 @@
     },
     "ariel": {
       "channel_id": "UCLOVejlTsRiKNXUJEjP070Q",
-      "video_id": "O-y0YaVr-W0",
-      "title": "20 de diciembre del 2026. Cuarto domingo de Adviento.",
-      "url": "https://www.youtube.com/watch?v=O-y0YaVr-W0",
-      "published_at": "2026-12-20T01:49:27Z",
-      "duration_seconds": 465
+      "video_id": "A34Lt1p3Hao",
+      "title": "21 de diciembre del 2026. Lunes de la cuarta semana de Adviento.",
+      "url": "https://www.youtube.com/watch?v=A34Lt1p3Hao",
+      "published_at": "2026-12-20T23:33:08Z",
+      "duration_seconds": 386
     },
     "percy": {
       "channel_id": "UCFncfuB-CNzDyipIuQtVh4w",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "VzvxRnhyJwo",
-      "title": "Una Novena de Navidad, Día 5: EL PEQUEÑO RESTO",
-      "url": "https://www.youtube.com/watch?v=VzvxRnhyJwo",
-      "published_at": "2026-12-20T17:15:08Z",
-      "duration_seconds": 1236
+      "video_id": "PQ2kcdKNhNc",
+      "title": "Sin miedo a la INTELIGENCIA ARTIFICIAL - Honestamente 181]",
+      "url": "https://www.youtube.com/watch?v=PQ2kcdKNhNc",
+      "published_at": "2026-12-21T00:15:00Z",
+      "duration_seconds": 3573
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "-rICa2vGTkU",
-      "title": "HOMILIA: El verdadero si de María (13 min)",
-      "url": "https://www.youtube.com/watch?v=-rICa2vGTkU",
-      "published_at": "2026-12-20T15:12:45Z",
-      "duration_seconds": 784
+      "video_id": "ymRIOMTrufU",
+      "title": "Partió sin demora (21-12-26)",
+      "url": "https://www.youtube.com/watch?v=ymRIOMTrufU",
+      "published_at": "2026-12-20T20:43:13Z",
+      "duration_seconds": 635
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "L-hJMkdyOVY",
-      "title": "Reporte del día [19 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=L-hJMkdyOVY",
-      "published_at": "2026-12-19T21:28:53Z",
-      "duration_seconds": 849
+      "video_id": "5orh8nAtFYg",
+      "title": "Los Planes de Dios [20 Dic] – Cristianos en Gaza - P Luis Montes",
+      "url": "https://www.youtube.com/watch?v=5orh8nAtFYg",
+      "published_at": "2026-12-20T19:57:11Z",
+      "duration_seconds": 860
     }
   }
 }
