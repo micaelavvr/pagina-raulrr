@@ -3,27 +3,27 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "4CTf-ibsdnI",
-      "title": "El Pesebre de Occidente y la historia del Santo Belén",
-      "url": "https://www.youtube.com/watch?v=4CTf-ibsdnI",
-      "published_at": "2026-12-21T13:00:08Z",
-      "duration_seconds": 495
+      "video_id": "1tGhucq_cnA",
+      "title": "EN DIRECTO | Saludos navideños del Papa León XIV a la Curia Romana | 21 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=1tGhucq_cnA",
+      "published_at": "2026-12-21T21:21:00Z",
+      "duration_seconds": 2681
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "VkJX8zsJtYU",
-      "title": "Laudes - 21 de diciembre (Feria Privilegiada 2026)",
-      "url": "https://www.youtube.com/watch?v=VkJX8zsJtYU",
-      "published_at": "2026-12-21T10:00:02Z",
-      "duration_seconds": 948
+      "video_id": "0gHvp-uepyg",
+      "title": "Tiempo de Adviento, tiempo de espera - P.  Wilmer Moyetones",
+      "url": "https://www.youtube.com/watch?v=0gHvp-uepyg",
+      "published_at": "2026-12-21T22:00:07Z",
+      "duration_seconds": 3457
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "4jz2v0OTZWY",
-      "title": "Evangelio día Lunes 21/12/26 - Padre Carlos Rosell - Lucas 1, 39-45 - La Visitación.",
-      "url": "https://www.youtube.com/watch?v=4jz2v0OTZWY",
-      "published_at": "2026-12-21T13:59:04Z",
-      "duration_seconds": 802
+      "video_id": "nnZP7l3dsu4",
+      "title": "Evangelio día Domingo 20/12/26 - Padre Augusto Meloni - Lucas 1, 26-38 - La Anunciación.",
+      "url": "https://www.youtube.com/watch?v=nnZP7l3dsu4",
+      "published_at": "2026-12-22T01:22:44Z",
+      "duration_seconds": 2118
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "Nib6gglyTJk",
-      "title": "Una Novena de Navidad, Día 6 - EL PRECURSOR",
-      "url": "https://www.youtube.com/watch?v=Nib6gglyTJk",
-      "published_at": "2026-12-21T17:15:08Z",
-      "duration_seconds": 1250
+      "video_id": "SVutgceb09k",
+      "title": "Cuando NADIE PARECE ENTENDERTE  [Retiro Sacerdotal, 5 de 8]",
+      "url": "https://www.youtube.com/watch?v=SVutgceb09k",
+      "published_at": "2026-12-22T00:15:02Z",
+      "duration_seconds": 5241
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "ymRIOMTrufU",
-      "title": "Partió sin demora (21-12-26)",
-      "url": "https://www.youtube.com/watch?v=ymRIOMTrufU",
-      "published_at": "2026-12-20T20:43:13Z",
-      "duration_seconds": 635
+      "video_id": "8Lnyh3s18RM",
+      "title": "✨🎄 UNA NOCHE PARA VOLVER A BELÉN 🎄✨",
+      "url": "https://www.youtube.com/watch?v=8Lnyh3s18RM",
+      "published_at": "2026-12-22T00:58:00Z",
+      "duration_seconds": 2318
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "UT-iQMWVtaM",
+      "video_id": "WpFRZ67RS7o",
       "title": "Volviendo al Adviento [21 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=UT-iQMWVtaM",
-      "published_at": "2026-12-21T20:00:34Z",
-      "duration_seconds": 573
+      "url": "https://www.youtube.com/watch?v=WpFRZ67RS7o",
+      "published_at": "2026-12-21T21:52:05Z",
+      "duration_seconds": 569
     }
   }
 }
