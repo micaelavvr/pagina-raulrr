@@ -3,11 +3,11 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "1tGhucq_cnA",
-      "title": "EN DIRECTO | Saludos navideños del Papa León XIV a la Curia Romana | 21 de diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=1tGhucq_cnA",
-      "published_at": "2026-12-21T21:21:00Z",
-      "duration_seconds": 2681
+      "video_id": "Dii-FpNGlhQ",
+      "title": "Terra Santa News Capítulo XI",
+      "url": "https://www.youtube.com/watch?v=Dii-FpNGlhQ",
+      "published_at": "2026-12-22T17:00:04Z",
+      "duration_seconds": 1374
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
@@ -19,11 +19,11 @@
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "nnZP7l3dsu4",
-      "title": "Evangelio día Domingo 20/12/26 - Padre Augusto Meloni - Lucas 1, 26-38 - La Anunciación.",
-      "url": "https://www.youtube.com/watch?v=nnZP7l3dsu4",
-      "published_at": "2026-12-22T01:22:44Z",
-      "duration_seconds": 2118
+      "video_id": "y63pDQfocGc",
+      "title": "Evangelio día Martes 22/12/26 - Padre Carlos Rosell - Lucas 1, 46-56 - Cántico de María.",
+      "url": "https://www.youtube.com/watch?v=y63pDQfocGc",
+      "published_at": "2026-12-22T14:01:50Z",
+      "duration_seconds": 773
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "iN74voLMZ7E",
-      "title": "La Santa Misa de Hoy | Feria de Adviento (22-12-2026) | Pbro. Javier Martín, FM",
-      "url": "https://www.youtube.com/watch?v=iN74voLMZ7E",
-      "published_at": "2026-12-22T09:52:23Z",
-      "duration_seconds": 1315
+      "video_id": "nDpi6TDjKUI",
+      "title": "Homilía│ Feria de Adviento 21.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
+      "url": "https://www.youtube.com/watch?v=nDpi6TDjKUI",
+      "published_at": "2026-12-22T15:19:54Z",
+      "duration_seconds": 455
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -67,11 +67,11 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "6LL8CVdBqJE",
-      "title": "v22d - Lucas 1, 46-56 - EVANGELIO DEL DÍA en Latín, Español y Griego",
-      "url": "https://www.youtube.com/watch?v=6LL8CVdBqJE",
-      "published_at": "2026-12-22T10:15:07Z",
-      "duration_seconds": 253
+      "video_id": "NO3ztiuqbcU",
+      "title": "Una Novena de Navidad, Día 7: ANUNCIO DEL NACIMIENTO DE CRISTO",
+      "url": "https://www.youtube.com/watch?v=NO3ztiuqbcU",
+      "published_at": "2026-12-22T17:15:07Z",
+      "duration_seconds": 1334
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "WpFRZ67RS7o",
-      "title": "Volviendo al Adviento [21 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=WpFRZ67RS7o",
-      "published_at": "2026-12-21T21:52:05Z",
-      "duration_seconds": 569
+      "video_id": "BNR9LhXC9qk",
+      "title": "La piñata y el Cardenal [22 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=BNR9LhXC9qk",
+      "published_at": "2026-12-22T17:24:10Z",
+      "duration_seconds": 441
     }
   }
 }
