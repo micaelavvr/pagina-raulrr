@@ -3,27 +3,27 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "Dii-FpNGlhQ",
-      "title": "Terra Santa News Capítulo XI",
-      "url": "https://www.youtube.com/watch?v=Dii-FpNGlhQ",
-      "published_at": "2026-12-22T17:00:04Z",
-      "duration_seconds": 1374
+      "video_id": "rAs0TtYjusA",
+      "title": "El acogedor hogar de don Guanella",
+      "url": "https://www.youtube.com/watch?v=rAs0TtYjusA",
+      "published_at": "2026-12-23T13:00:16Z",
+      "duration_seconds": 484
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "dSAh7X0FYi0",
-      "title": "Laudes - 23 de diciembre (Feria Privilegiada 2026)",
-      "url": "https://www.youtube.com/watch?v=dSAh7X0FYi0",
-      "published_at": "2026-12-23T10:00:15Z",
-      "duration_seconds": 927
+      "video_id": "euUbytee8vQ",
+      "title": "Audiencia General del Papa León XIV - 23 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=euUbytee8vQ",
+      "published_at": "2026-12-23T10:44:09Z",
+      "duration_seconds": 3045
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "y63pDQfocGc",
-      "title": "Evangelio día Martes 22/12/26 - Padre Carlos Rosell - Lucas 1, 46-56 - Cántico de María.",
-      "url": "https://www.youtube.com/watch?v=y63pDQfocGc",
-      "published_at": "2026-12-22T14:01:50Z",
-      "duration_seconds": 773
+      "video_id": "UsQ9ynl1un8",
+      "title": "Evangelio día Miércoles 23/12/26 Padre Carlos Rosell, Lc 1, 57-66 Circuncisión de Juan el Bautista",
+      "url": "https://www.youtube.com/watch?v=UsQ9ynl1un8",
+      "published_at": "2026-12-23T14:18:43Z",
+      "duration_seconds": 848
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "xUkOvDE4gzQ",
-      "title": "Acompaña a María de Nazaret a Belén. Día 7 | Homilía, Feria Tiempo de Adviento | P. Santiago Martín",
-      "url": "https://www.youtube.com/watch?v=xUkOvDE4gzQ",
-      "published_at": "2026-12-23T06:00:25Z",
-      "duration_seconds": 735
+      "video_id": "uElYYAjdIEw",
+      "title": "Homilía│ Feria de Adviento 22.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
+      "url": "https://www.youtube.com/watch?v=uElYYAjdIEw",
+      "published_at": "2026-12-23T16:25:28Z",
+      "duration_seconds": 332
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -67,11 +67,11 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "f5Oe6ZuCQpE",
-      "title": "La medida de la MADUREZ SACERDOTAL [Retiro Sacerdotal, 6 de 8]",
-      "url": "https://www.youtube.com/watch?v=f5Oe6ZuCQpE",
-      "published_at": "2026-12-23T00:15:24Z",
-      "duration_seconds": 5063
+      "video_id": "lFloeBmL0lo",
+      "title": "Una Novena de Navidad, Día 8: LA VISITA DE MARÍA A ISABEL",
+      "url": "https://www.youtube.com/watch?v=lFloeBmL0lo",
+      "published_at": "2026-12-23T17:15:08Z",
+      "duration_seconds": 1253
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "BNR9LhXC9qk",
-      "title": "La piñata y el Cardenal [22 Dic] – Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=BNR9LhXC9qk",
-      "published_at": "2026-12-22T17:24:10Z",
-      "duration_seconds": 441
+      "video_id": "MkWLQRbQSb0",
+      "title": "Rosario por la Paz: Gaza–Belén [23 Dic] – Cristianos en Gaza - P Luis Montes",
+      "url": "https://www.youtube.com/watch?v=MkWLQRbQSb0",
+      "published_at": "2026-12-23T18:02:43Z",
+      "duration_seconds": 421
     }
   }
 }
