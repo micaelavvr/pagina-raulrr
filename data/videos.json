@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "rAs0TtYjusA",
-      "title": "El acogedor hogar de don Guanella",
-      "url": "https://www.youtube.com/watch?v=rAs0TtYjusA",
-      "published_at": "2026-12-23T13:00:16Z",
-      "duration_seconds": 484
+      "video_id": "Y7fTPT0S55Y",
+      "title": "EN DIRECTO | Audiencia General del Papa León XIV desde el Vaticano | 23 de Diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=Y7fTPT0S55Y",
+      "published_at": "2026-12-23T21:44:47Z",
+      "duration_seconds": 3300
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "euUbytee8vQ",
-      "title": "Audiencia General del Papa León XIV - 23 de diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=euUbytee8vQ",
-      "published_at": "2026-12-23T10:44:09Z",
-      "duration_seconds": 3045
+      "video_id": "DR934vljm-Y",
+      "title": "Compañeros de Camino: Santo Toribio y Papa León",
+      "url": "https://www.youtube.com/watch?v=DR934vljm-Y",
+      "published_at": "2026-12-23T23:00:25Z",
+      "duration_seconds": 1024
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "lFloeBmL0lo",
-      "title": "Una Novena de Navidad, Día 8: LA VISITA DE MARÍA A ISABEL",
-      "url": "https://www.youtube.com/watch?v=lFloeBmL0lo",
-      "published_at": "2026-12-23T17:15:08Z",
-      "duration_seconds": 1253
+      "video_id": "zdfA6IxHGng",
+      "title": "Sacerdotes RENOVADOS EN EL ESPÍRITU SANTO [Retiro Sacerdotal, 7 de 8]",
+      "url": "https://www.youtube.com/watch?v=zdfA6IxHGng",
+      "published_at": "2026-12-24T00:15:05Z",
+      "duration_seconds": 4554
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "8IkplpWXvGA",
-      "title": "Vidas paralelas (23-12-26)",
-      "url": "https://www.youtube.com/watch?v=8IkplpWXvGA",
-      "published_at": "2026-12-23T00:46:55Z",
-      "duration_seconds": 668
+      "video_id": "x7pAhlTGPfQ",
+      "title": "Los tesoros de San José (24-12-26)",
+      "url": "https://www.youtube.com/watch?v=x7pAhlTGPfQ",
+      "published_at": "2026-12-24T01:31:50Z",
+      "duration_seconds": 627
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
