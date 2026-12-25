@@ -3,11 +3,11 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "Y7fTPT0S55Y",
-      "title": "EN DIRECTO | Audiencia General del Papa León XIV desde el Vaticano | 23 de Diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=Y7fTPT0S55Y",
-      "published_at": "2026-12-23T21:44:47Z",
-      "duration_seconds": 3300
+      "video_id": "J426CGl8IJg",
+      "title": "EN DIRECTO | Santa Misa de Nochebuena del Papa León XIV – Natividad del Señor | 24 dic 2026",
+      "url": "https://www.youtube.com/watch?v=J426CGl8IJg",
+      "published_at": "2026-12-24T22:58:41Z",
+      "duration_seconds": 8371
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
@@ -27,19 +27,19 @@
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
-      "video_id": "BeuaK-Sm1oc",
-      "title": "Homilía 24.12.2026 / Ferias Mayores de Adviento 24",
-      "url": "https://www.youtube.com/watch?v=BeuaK-Sm1oc",
-      "published_at": "2026-12-24T05:00:03Z",
-      "duration_seconds": 267
+      "video_id": "My6i8ox1keU",
+      "title": "Homilia del Papa en la Misa del Gallo 2026-12-24",
+      "url": "https://www.youtube.com/watch?v=My6i8ox1keU",
+      "published_at": "2026-12-24T22:04:10Z",
+      "duration_seconds": 641
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "vNUXNzNXrKs",
-      "title": "Santa Misa de Hoy | Feria de Adviento (24-12-2026) | Pbro. Santiago Martín, FM",
-      "url": "https://www.youtube.com/watch?v=vNUXNzNXrKs",
-      "published_at": "2026-12-24T06:00:38Z",
-      "duration_seconds": 1971
+      "video_id": "rlQ1Z7UYUgA",
+      "title": "La Santa Misa de Hoy | La Natividad del Señor (25-12-2026) | Pbro. Javier Martín, FM",
+      "url": "https://www.youtube.com/watch?v=rlQ1Z7UYUgA",
+      "published_at": "2026-12-25T01:08:37Z",
+      "duration_seconds": 2346
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "6Z0pvdwU0NY",
-      "title": "Una Novena de Navidad, Día 9: UN NIÑO NOS HA NACIDO",
-      "url": "https://www.youtube.com/watch?v=6Z0pvdwU0NY",
-      "published_at": "2026-12-24T17:15:07Z",
-      "duration_seconds": 1398
+      "video_id": "vwtH01Oo2Is",
+      "title": "SACERDOTES: Con la FIRMEZA de San Pedro y la AUDACIA de San Pablo [Retiro Sacerdotal, 8 de 8]",
+      "url": "https://www.youtube.com/watch?v=vwtH01Oo2Is",
+      "published_at": "2026-12-25T00:15:12Z",
+      "duration_seconds": 4382
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "nTQAJYNfPKM",
-      "title": "Belén: una escuela de amor (29 min)",
-      "url": "https://www.youtube.com/watch?v=nTQAJYNfPKM",
-      "published_at": "2026-12-24T02:09:20Z",
-      "duration_seconds": 1753
+      "video_id": "B-g3kdeJ9Cg",
+      "title": "Paz en la tierra a los hombres que ama el Señor (25-12-26)",
+      "url": "https://www.youtube.com/watch?v=B-g3kdeJ9Cg",
+      "published_at": "2026-12-24T22:51:22Z",
+      "duration_seconds": 692
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "MkWLQRbQSb0",
-      "title": "Rosario por la Paz: Gaza–Belén [23 Dic] – Cristianos en Gaza - P Luis Montes",
-      "url": "https://www.youtube.com/watch?v=MkWLQRbQSb0",
-      "published_at": "2026-12-23T18:02:43Z",
-      "duration_seconds": 421
+      "video_id": "jmlYB7HnNVk",
+      "title": "Mensaje de Navidad del Cardenal Pizzaballa [24 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=jmlYB7HnNVk",
+      "published_at": "2026-12-24T20:14:54Z",
+      "duration_seconds": 211
     }
   }
 }
