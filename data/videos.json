@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "T_h9aM55OLQ",
-      "title": "🔴 EN DIRECTO | Papa León XIV – Bendición Urbi et Orbi de Navidad | 25 dic 2026",
-      "url": "https://www.youtube.com/watch?v=T_h9aM55OLQ",
-      "published_at": "2026-12-25T11:27:53Z",
-      "duration_seconds": 3161
+      "video_id": "aTxpWQCxHHk",
+      "title": "EN DIRECTO | Papa León celebra la Santa Misa de Navidad: La Natividad del Señor | 25 dic 2026",
+      "url": "https://www.youtube.com/watch?v=aTxpWQCxHHk",
+      "published_at": "2026-12-25T22:32:02Z",
+      "duration_seconds": 5846
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "TjApmsgscbg",
-      "title": "Papa León XIV - Santa Misa en la noche de Navidad",
-      "url": "https://www.youtube.com/watch?v=TjApmsgscbg",
-      "published_at": "2026-12-25T11:00:45Z",
-      "duration_seconds": 8021
+      "video_id": "iOMT0jJMlYA",
+      "title": "Papa León XIV - Mensaje navideño y Bendición Urbi et Orbi",
+      "url": "https://www.youtube.com/watch?v=iOMT0jJMlYA",
+      "published_at": "2026-12-25T23:31:51Z",
+      "duration_seconds": 3241
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "5Tk4eM7LRUI",
-      "title": "Misa de la Noche de Navidad",
-      "url": "https://www.youtube.com/watch?v=5Tk4eM7LRUI",
-      "published_at": "2026-12-25T15:51:51Z",
-      "duration_seconds": 3494
+      "video_id": "-tfh41nA0ns",
+      "title": "Nació de noche para vencer a la noche. ¡Feliz Navidad!",
+      "url": "https://www.youtube.com/watch?v=-tfh41nA0ns",
+      "published_at": "2026-12-26T00:15:07Z",
+      "duration_seconds": 672
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "hdsKlbtcAQs",
-      "title": "HOMILIA: Dios nace donde más duele  (10 min)",
-      "url": "https://www.youtube.com/watch?v=hdsKlbtcAQs",
-      "published_at": "2026-12-25T14:35:50Z",
-      "duration_seconds": 567
+      "video_id": "KWfw08SZViU",
+      "title": "“Testimonio. San Esteban, Protomártir.” (26-12-26)",
+      "url": "https://www.youtube.com/watch?v=KWfw08SZViU",
+      "published_at": "2026-12-25T23:58:53Z",
+      "duration_seconds": 659
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "jmlYB7HnNVk",
-      "title": "Mensaje de Navidad del Cardenal Pizzaballa [24 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=jmlYB7HnNVk",
-      "published_at": "2026-12-24T20:14:54Z",
-      "duration_seconds": 211
+      "video_id": "mc94411fUBg",
+      "title": "Otra Navidad en Gaza [25 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=mc94411fUBg",
+      "published_at": "2026-12-25T21:54:09Z",
+      "duration_seconds": 1118
     }
   }
 }
