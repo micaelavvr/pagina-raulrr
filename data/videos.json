@@ -3,35 +3,35 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "aTxpWQCxHHk",
-      "title": "EN DIRECTO | Papa León celebra la Santa Misa de Navidad: La Natividad del Señor | 25 dic 2026",
-      "url": "https://www.youtube.com/watch?v=aTxpWQCxHHk",
-      "published_at": "2026-12-25T22:32:02Z",
-      "duration_seconds": 5846
+      "video_id": "ISfAUxzTOwY",
+      "title": "🔴 EN VIVO | Ángelus del Papa León XIV desde el Vaticano | San Esteban, primer mártir | 26 Dic 2026",
+      "url": "https://www.youtube.com/watch?v=ISfAUxzTOwY",
+      "published_at": "2026-12-26T23:14:29Z",
+      "duration_seconds": 850
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "4nlwxa6YZeQ",
-      "title": "Laudes - San Esteban",
-      "url": "https://www.youtube.com/watch?v=4nlwxa6YZeQ",
-      "published_at": "2026-12-26T10:00:32Z",
-      "duration_seconds": 1230
+      "video_id": "6DWru72ikyw",
+      "title": "Ángelus con el Papa León XIV - Sábado 26 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=6DWru72ikyw",
+      "published_at": "2026-12-26T23:13:48Z",
+      "duration_seconds": 940
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "zaaDoYZTQ_Y",
-      "title": "Evangelio día Sábado 26/12/26 - Padre Carlos Rosell - Mateo 10, 17-22 - Predicción de persecuciones.",
-      "url": "https://www.youtube.com/watch?v=zaaDoYZTQ_Y",
-      "published_at": "2026-12-26T14:05:52Z",
-      "duration_seconds": 854
+      "video_id": "u-Rf3YQdUn4",
+      "title": "Evangelio día Sábado 26/12/26 - Padre Augusto Meloni - Mateo 10, 17-22 - Predicción de persecuciones",
+      "url": "https://www.youtube.com/watch?v=u-Rf3YQdUn4",
+      "published_at": "2026-12-27T01:51:42Z",
+      "duration_seconds": 1455
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
-      "video_id": "q-3YoBT4KRY",
-      "title": "Homilía 26.12.2026 / San Esteban",
-      "url": "https://www.youtube.com/watch?v=q-3YoBT4KRY",
-      "published_at": "2026-12-26T05:00:12Z",
-      "duration_seconds": 254
+      "video_id": "DrS3XtNTAjc",
+      "title": "Amar en verdad / Homilía 27.12.2026 / Sagrada Familia",
+      "url": "https://www.youtube.com/watch?v=DrS3XtNTAjc",
+      "published_at": "2026-12-27T05:00:15Z",
+      "duration_seconds": 645
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
@@ -51,11 +51,11 @@
     },
     "ariel": {
       "channel_id": "UCLOVejlTsRiKNXUJEjP070Q",
-      "video_id": "lsILAVU8hUo",
-      "title": "26 de diciembre del 2026. Fiesta de San Esteban protomartir.",
-      "url": "https://www.youtube.com/watch?v=lsILAVU8hUo",
-      "published_at": "2026-12-26T03:48:49Z",
-      "duration_seconds": 457
+      "video_id": "g_RJO_SNuAc",
+      "title": "27 de diciembre del 2026. Fiesta de la Sagrada familia.",
+      "url": "https://www.youtube.com/watch?v=g_RJO_SNuAc",
+      "published_at": "2026-12-27T03:34:12Z",
+      "duration_seconds": 619
     },
     "percy": {
       "channel_id": "UCFncfuB-CNzDyipIuQtVh4w",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "K_YvKh3AG74",
-      "title": "Exégesis Simple para la Fiesta de la Sagrada Familia, ciclo B (DKmino 137)",
-      "url": "https://www.youtube.com/watch?v=K_YvKh3AG74",
-      "published_at": "2026-12-26T12:15:08Z",
-      "duration_seconds": 2542
+      "video_id": "kOSs6hjH-4g",
+      "title": "CON NUESTRA MANERA DE VIVIR definimos nuestra eternidad - Homilía en la Fiesta de San Esteban",
+      "url": "https://www.youtube.com/watch?v=kOSs6hjH-4g",
+      "published_at": "2026-12-27T00:15:10Z",
+      "duration_seconds": 875
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "KWfw08SZViU",
-      "title": "“Testimonio. San Esteban, Protomártir.” (26-12-26)",
-      "url": "https://www.youtube.com/watch?v=KWfw08SZViU",
-      "published_at": "2026-12-25T23:58:53Z",
-      "duration_seconds": 659
+      "video_id": "oaH_ULMTPnM",
+      "title": "HOMILIA: La gran familia (12 min)",
+      "url": "https://www.youtube.com/watch?v=oaH_ULMTPnM",
+      "published_at": "2026-12-27T00:44:23Z",
+      "duration_seconds": 731
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
