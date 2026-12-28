@@ -3,27 +3,27 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "xJr_CUwOELg",
-      "title": "🔴 EN DIRECTO | Ángelus del Papa León XIV desde el Vaticano | Sagrada Familia | 27 Diciembre 2026",
-      "url": "https://www.youtube.com/watch?v=xJr_CUwOELg",
-      "published_at": "2026-12-27T23:19:02Z",
-      "duration_seconds": 955
+      "video_id": "woF-5ftjBiM",
+      "title": "Los sonidos sagrados de la Navidad",
+      "url": "https://www.youtube.com/watch?v=woF-5ftjBiM",
+      "published_at": "2026-12-28T13:24:30Z",
+      "duration_seconds": 1640
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "Ci6uFBF53as",
-      "title": "Laudes - Los Santos Inocentes",
-      "url": "https://www.youtube.com/watch?v=Ci6uFBF53as",
-      "published_at": "2026-12-28T10:00:05Z",
-      "duration_seconds": 1065
+      "video_id": "1Iz34r4qwYE",
+      "title": "😇 SANTA CECILIA ✍️ HISTORIAS SANTAS 🌻🌹🌷 LIRIOS Y ROSAS DEL JARDÍN DE LA IGLESIA:",
+      "url": "https://www.youtube.com/watch?v=1Iz34r4qwYE",
+      "published_at": "2026-12-28T19:53:38Z",
+      "duration_seconds": 208
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "rD0tBYqNjYo",
-      "title": "Hoy es el día del Señor, Padre Carlos Rosell - Lucas 2, 22-40 - Presentación de Jesús🙏😇✝💪 (27-12-26)",
-      "url": "https://www.youtube.com/watch?v=rD0tBYqNjYo",
-      "published_at": "2026-12-27T16:01:58Z",
-      "duration_seconds": 954
+      "video_id": "qRZwwoC-hqE",
+      "title": "Evangelio Lunes 28/12/26 Padre Carlos Rosell, Mt 2, 13-18 Huida a Egipto y muerte de los inocentes",
+      "url": "https://www.youtube.com/watch?v=qRZwwoC-hqE",
+      "published_at": "2026-12-28T14:31:05Z",
+      "duration_seconds": 1036
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "ueJEurOQHEw",
-      "title": "La Santa Misa de Hoy | Fiesta de los Santo Inocentes, mártires (28-12-2026) | P. Javier Martín, FM",
-      "url": "https://www.youtube.com/watch?v=ueJEurOQHEw",
-      "published_at": "2026-12-28T10:05:23Z",
-      "duration_seconds": 1456
+      "video_id": "MeW-OmRRr5Q",
+      "title": "Homilía│ Sagrada Familia: Jesús, María y José 27.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
+      "url": "https://www.youtube.com/watch?v=MeW-OmRRr5Q",
+      "published_at": "2026-12-28T19:50:07Z",
+      "duration_seconds": 711
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "NXAl8Ewxq_E",
-      "title": "Jesús, María y José estuvieron en Gaza [27 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=NXAl8Ewxq_E",
-      "published_at": "2026-12-27T18:28:06Z",
-      "duration_seconds": 952
+      "video_id": "HAwb9xnPzNQ",
+      "title": "Los sonidos de la alegría [28 Dic] - Cristianos en Gaza - P Luis Montes",
+      "url": "https://www.youtube.com/watch?v=HAwb9xnPzNQ",
+      "published_at": "2026-12-28T19:44:43Z",
+      "duration_seconds": 450
     }
   }
 }
