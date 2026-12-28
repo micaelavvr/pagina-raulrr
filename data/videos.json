@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "ISfAUxzTOwY",
-      "title": "🔴 EN VIVO | Ángelus del Papa León XIV desde el Vaticano | San Esteban, primer mártir | 26 Dic 2026",
-      "url": "https://www.youtube.com/watch?v=ISfAUxzTOwY",
-      "published_at": "2026-12-26T23:14:29Z",
-      "duration_seconds": 850
+      "video_id": "xJr_CUwOELg",
+      "title": "🔴 EN DIRECTO | Ángelus del Papa León XIV desde el Vaticano | Sagrada Familia | 27 Diciembre 2026",
+      "url": "https://www.youtube.com/watch?v=xJr_CUwOELg",
+      "published_at": "2026-12-27T23:19:02Z",
+      "duration_seconds": 955
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "2or1SEP1Vg4",
-      "title": "Laudes - La Sagrada Familia",
-      "url": "https://www.youtube.com/watch?v=2or1SEP1Vg4",
-      "published_at": "2026-12-27T10:00:35Z",
-      "duration_seconds": 1116
+      "video_id": "yWZcemhfLMA",
+      "title": "Ángelus con el Papa León XIV - Domingo 27 de diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=yWZcemhfLMA",
+      "published_at": "2026-12-27T23:17:46Z",
+      "duration_seconds": 926
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -67,19 +67,19 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "AUp1bCcLLU8",
-      "title": "¡LA GRACIA! Domingo, 27 de diciembre de 2026",
-      "url": "https://www.youtube.com/watch?v=AUp1bCcLLU8",
-      "published_at": "2026-12-27T10:30:11Z",
-      "duration_seconds": 394
+      "video_id": "2G7YdyQ6p5Y",
+      "title": "CINCO PALABRAS para vivir la Navidad",
+      "url": "https://www.youtube.com/watch?v=2G7YdyQ6p5Y",
+      "published_at": "2026-12-28T00:15:34Z",
+      "duration_seconds": 1171
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "oaH_ULMTPnM",
-      "title": "HOMILIA: La gran familia (12 min)",
-      "url": "https://www.youtube.com/watch?v=oaH_ULMTPnM",
-      "published_at": "2026-12-27T00:44:23Z",
-      "duration_seconds": 731
+      "video_id": "k90PbObhWdo",
+      "title": "Dios también saca bien de las heridas (28-12-26)",
+      "url": "https://www.youtube.com/watch?v=k90PbObhWdo",
+      "published_at": "2026-12-27T21:33:54Z",
+      "duration_seconds": 654
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
