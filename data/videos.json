@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "0p1HzjyJuCU",
-      "title": "Terra Santa News Capítulo XII",
-      "url": "https://www.youtube.com/watch?v=0p1HzjyJuCU",
-      "published_at": "2026-12-29T13:00:09Z",
-      "duration_seconds": 1211
+      "video_id": "F6RGX-5nJJk",
+      "title": "EN DIRECTO | Audiencia General del Papa León XIV desde el Vaticano | 30 de Diciembre de 2026",
+      "url": "https://www.youtube.com/watch?v=F6RGX-5nJJk",
+      "published_at": "2026-12-30T23:09:03Z",
+      "duration_seconds": 8361
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "CttlpqkZb5Q",
-      "title": "Saludo del Santo Padre León XIV a los fieles presentes en la Basílica de San Pedro",
-      "url": "https://www.youtube.com/watch?v=CttlpqkZb5Q",
-      "published_at": "2026-12-30T11:06:50Z",
-      "duration_seconds": 835
+      "video_id": "v45bJNweWao",
+      "title": "El alma de los Toribianitos",
+      "url": "https://www.youtube.com/watch?v=v45bJNweWao",
+      "published_at": "2026-12-30T23:00:09Z",
+      "duration_seconds": 1594
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "XPyPq1lJuJ8",
-      "title": "Santa Misa de Hoy | Sexto Día de la Octava de Navidad (30-12-2026) | Pbro. Santiago Martín, FM",
-      "url": "https://www.youtube.com/watch?v=XPyPq1lJuJ8",
-      "published_at": "2026-12-30T06:00:19Z",
-      "duration_seconds": 2079
+      "video_id": "l3UqeJRLi8o",
+      "title": "Homilía│ V Día de La Octava de Navidad 29.12.2026│ Pbro. Alberto Hernandez FM │ www.magnificat.tv│",
+      "url": "https://www.youtube.com/watch?v=l3UqeJRLi8o",
+      "published_at": "2026-12-30T18:08:16Z",
+      "duration_seconds": 444
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "1O-NqrCWMYE",
-      "title": "En favor de la paz",
-      "url": "https://www.youtube.com/watch?v=1O-NqrCWMYE",
-      "published_at": "2026-12-29T23:24:19Z",
-      "duration_seconds": 908
+      "video_id": "mZIZ_1m1THc",
+      "title": "Cantidad, variedad y continuidad [30 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=mZIZ_1m1THc",
+      "published_at": "2026-12-30T19:21:49Z",
+      "duration_seconds": 420
     }
   }
 }
