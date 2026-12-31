@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "Ku3RxKibw3c",
-      "title": "Terra Santa News Capítulo XIII",
-      "url": "https://www.youtube.com/watch?v=Ku3RxKibw3c",
-      "published_at": "2026-12-31T12:45:34Z",
-      "duration_seconds": 1381
+      "video_id": "g82DrYO0i5I",
+      "title": "🔴 EN DIRECTO | Primeras Vísperas y Te Deum de acción de gracias | 31 de diciembre de 2025",
+      "url": "https://www.youtube.com/watch?v=g82DrYO0i5I",
+      "published_at": "2026-12-31T17:35:19Z",
+      "duration_seconds": 5905
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "jc1z7r-pOVA",
-      "title": "Laudes - 31 de diciembre VII Día de la Octava de Navidad",
-      "url": "https://www.youtube.com/watch?v=jc1z7r-pOVA",
-      "published_at": "2026-12-31T10:00:12Z",
-      "duration_seconds": 1125
+      "video_id": "QncciHDNklA",
+      "title": "CAMINANDO  - Navidad Peruana 2021 en la Santa Sede",
+      "url": "https://www.youtube.com/watch?v=QncciHDNklA",
+      "published_at": "2026-12-31T22:00:07Z",
+      "duration_seconds": 960
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -27,11 +27,11 @@
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
-      "video_id": "KU10namJkss",
-      "title": "Homilía 31.12.2026 / Día VII de la Octava de Navidad",
-      "url": "https://www.youtube.com/watch?v=KU10namJkss",
-      "published_at": "2026-12-31T06:26:37Z",
-      "duration_seconds": 263
+      "video_id": "MViDeiaiTXk",
+      "title": "Primeras Visperas y Te Deum de FIN DE AÑO con el Papa 2026-12-31",
+      "url": "https://www.youtube.com/watch?v=MViDeiaiTXk",
+      "published_at": "2026-12-31T20:12:05Z",
+      "duration_seconds": 5464
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
@@ -51,11 +51,11 @@
     },
     "ariel": {
       "channel_id": "UCLOVejlTsRiKNXUJEjP070Q",
-      "video_id": "9pEjlodlM7A",
-      "title": "31 de diciembre del tiempo 2026. Día séptimo de la octava de Navidad.",
-      "url": "https://www.youtube.com/watch?v=9pEjlodlM7A",
-      "published_at": "2026-12-31T03:29:43Z",
-      "duration_seconds": 480
+      "video_id": "4K50UY1whU8",
+      "title": "01 de enero del 2027. Solemnidad de Santa María Madre de Dios.",
+      "url": "https://www.youtube.com/watch?v=4K50UY1whU8",
+      "published_at": "2026-12-31T23:30:41Z",
+      "duration_seconds": 418
     },
     "percy": {
       "channel_id": "UCFncfuB-CNzDyipIuQtVh4w",
@@ -75,11 +75,11 @@
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
-      "video_id": "rqnKf2EzxI4",
-      "title": "Perspectiva de eternidad (31-12-26)",
-      "url": "https://www.youtube.com/watch?v=rqnKf2EzxI4",
-      "published_at": "2026-12-31T01:25:48Z",
-      "duration_seconds": 679
+      "video_id": "xB0WUAP_BNc",
+      "title": "María: Madre y Reina (1-1-27)",
+      "url": "https://www.youtube.com/watch?v=xB0WUAP_BNc",
+      "published_at": "2026-12-31T22:59:04Z",
+      "duration_seconds": 721
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "mZIZ_1m1THc",
-      "title": "Cantidad, variedad y continuidad [30 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=mZIZ_1m1THc",
-      "published_at": "2026-12-30T19:21:49Z",
-      "duration_seconds": 420
+      "video_id": "FBROuvGehNo",
+      "title": "Final de Año [31 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=FBROuvGehNo",
+      "published_at": "2026-12-31T19:32:40Z",
+      "duration_seconds": 282
     }
   }
 }
