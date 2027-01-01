@@ -3,19 +3,19 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "PBB4hzPoHKU",
-      "title": "🔴 EN DIRECTO | Santa Misa del Papa León en la solemnidad de María Madre de Dios | 1 de enero de 2027",
-      "url": "https://www.youtube.com/watch?v=PBB4hzPoHKU",
-      "published_at": "2027-01-01T10:31:51Z",
-      "duration_seconds": 5816
+      "video_id": "OLgnEL8c7eI",
+      "title": "🔴 EN VIVO | Ángelus del Papa León XIV desde el Vaticano | Día de Año Nuevo | 1 de enero de 2027",
+      "url": "https://www.youtube.com/watch?v=OLgnEL8c7eI",
+      "published_at": "2027-01-01T23:28:45Z",
+      "duration_seconds": 1015
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "84Dyvw5YB0E",
-      "title": "Laudes - Santa Maria Madre de Dios",
-      "url": "https://www.youtube.com/watch?v=84Dyvw5YB0E",
-      "published_at": "2027-01-01T10:00:29Z",
-      "duration_seconds": 1180
+      "video_id": "IW8qLNtWFYc",
+      "title": "Ángelus con el Papa León XIV - Viernes 01 de enero de 2027",
+      "url": "https://www.youtube.com/watch?v=IW8qLNtWFYc",
+      "published_at": "2027-01-01T23:14:48Z",
+      "duration_seconds": 1070
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
@@ -35,11 +35,11 @@
     },
     "magnificat": {
       "channel_id": "UCLc_sOTchYgGsTCMuXs3Duw",
-      "video_id": "Obz8gsU-7nA",
-      "title": "La Santa Misa de Hoy | Solemnidad de Santa María, Madre de Dios (01-01-2027) | P. Javier Martín, FM",
-      "url": "https://www.youtube.com/watch?v=Obz8gsU-7nA",
-      "published_at": "2027-01-01T06:30:11Z",
-      "duration_seconds": 1956
+      "video_id": "-J68nAYffyI",
+      "title": "Alarma por el abandono del catolicismo en favor del lefebvrianismo. Trump y el sufrimiento de Cuba",
+      "url": "https://www.youtube.com/watch?v=-J68nAYffyI",
+      "published_at": "2027-01-01T18:39:22Z",
+      "duration_seconds": 1004
     },
     "vozcatolica": {
       "channel_id": "UCOxvYw7jLkXF6NaGODFF5fA",
@@ -91,11 +91,11 @@
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
-      "video_id": "FBROuvGehNo",
-      "title": "Final de Año [31 Dic] - Cristianos en Gaza - P Gabriel Romanelli",
-      "url": "https://www.youtube.com/watch?v=FBROuvGehNo",
-      "published_at": "2026-12-31T19:32:40Z",
-      "duration_seconds": 282
+      "video_id": "dOiolUR0pxY",
+      "title": "El gran misterio de la Virgen Madre [1 Ene] - Cristianos en Gaza - P Gabriel Romanelli",
+      "url": "https://www.youtube.com/watch?v=dOiolUR0pxY",
+      "published_at": "2027-01-01T18:49:54Z",
+      "duration_seconds": 399
     }
   }
 }
