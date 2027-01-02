@@ -3,27 +3,27 @@
   "channels": {
     "ewtn": {
       "channel_id": "UCP-G5PtNEjL257XFBGqsy-w",
-      "video_id": "OLgnEL8c7eI",
-      "title": "🔴 EN VIVO | Ángelus del Papa León XIV desde el Vaticano | Día de Año Nuevo | 1 de enero de 2027",
-      "url": "https://www.youtube.com/watch?v=OLgnEL8c7eI",
-      "published_at": "2027-01-01T23:28:45Z",
-      "duration_seconds": 1015
+      "video_id": "dRLY-DLuG8k",
+      "title": "Terra Santa News Capítulo XIV",
+      "url": "https://www.youtube.com/watch?v=dRLY-DLuG8k",
+      "published_at": "2027-01-02T13:00:19Z",
+      "duration_seconds": 1235
     },
     "pasolini": {
       "channel_id": "UCXV094JOu2Sx3tWe-iuRNsQ",
-      "video_id": "IW8qLNtWFYc",
-      "title": "Ángelus con el Papa León XIV - Viernes 01 de enero de 2027",
-      "url": "https://www.youtube.com/watch?v=IW8qLNtWFYc",
-      "published_at": "2027-01-01T23:14:48Z",
-      "duration_seconds": 1070
+      "video_id": "49M4VgwzEP0",
+      "title": "Laudes - San Basilio Magno y San Gregorio Nacianceno",
+      "url": "https://www.youtube.com/watch?v=49M4VgwzEP0",
+      "published_at": "2027-01-02T10:00:10Z",
+      "duration_seconds": 1046
     },
     "rosell": {
       "channel_id": "UCib7Q2AlQC1slzKPalmMoWQ",
-      "video_id": "Tf7LzmOuytU",
-      "title": "Evangelio día Viernes 01/01/27 Padre Carlos Rosell - Lucas 2, 16-21 Solemnidad María, Madre de Dios",
-      "url": "https://www.youtube.com/watch?v=Tf7LzmOuytU",
-      "published_at": "2027-01-01T15:24:27Z",
-      "duration_seconds": 1179
+      "video_id": "JWOHX5b9V9U",
+      "title": "Evangelio día Sábado 02/01/26 - Padre Carlos Rosell - Juan 1, 19-28 - El testimonio de Juan.",
+      "url": "https://www.youtube.com/watch?v=JWOHX5b9V9U",
+      "published_at": "2027-01-02T14:10:54Z",
+      "duration_seconds": 911
     },
     "munilla": {
       "channel_id": "UCxLQxG-wSwgTxnHyOA0U7eg",
@@ -67,11 +67,11 @@
     },
     "fraynelson": {
       "channel_id": "UC8BDeEogqEhK29bVPQeWzKA",
-      "video_id": "oS8xzd1D-HU",
-      "title": "Cómo llegó San Juan a afirmar el origen eterno de Jesucristo",
-      "url": "https://www.youtube.com/watch?v=oS8xzd1D-HU",
-      "published_at": "2027-01-02T00:15:40Z",
-      "duration_seconds": 2227
+      "video_id": "j_8OhcpO50M",
+      "title": "Exégesis Simple para la Epifanía del Señor (DKmino epif)",
+      "url": "https://www.youtube.com/watch?v=j_8OhcpO50M",
+      "published_at": "2027-01-02T12:15:09Z",
+      "duration_seconds": 3122
     },
     "hablarconjesus": {
       "channel_id": "UCdSkVcJyFalZ2C3j95n1hVg",
@@ -83,11 +83,11 @@
     },
     "barron": {
       "channel_id": "UCvq4GADNz9sltdlA_dK3GBA",
-      "video_id": "HhI0H0z1uGU",
-      "title": "La Familia de la Fe — Sermón del Domingo del obispo Robert Barron",
-      "url": "https://www.youtube.com/watch?v=HhI0H0z1uGU",
-      "published_at": "2026-12-26T16:00:36Z",
-      "duration_seconds": 841
+      "video_id": "7OgQLr_9BQ0",
+      "title": "El Viaje de los Magos — Sermón del Domingo del obispo Robert Barron",
+      "url": "https://www.youtube.com/watch?v=7OgQLr_9BQ0",
+      "published_at": "2027-01-02T16:00:39Z",
+      "duration_seconds": 894
     },
     "romanelli": {
       "channel_id": "UC-ku7H0Lv98CqIutr7loEVw",
